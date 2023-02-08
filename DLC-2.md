@@ -1,1 +1,11 @@
-Welcome to the Terminal-card wiki!
+# 📯 Introductie
+
+# 📯 Analyseren
+
+# 📯 Ontwerpen
+
+# 📯 Bouwen
+
+# 📯 Integreren
+
+# 📯 Testen
