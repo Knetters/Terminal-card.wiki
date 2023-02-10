@@ -53,5 +53,9 @@ fillBar();
 ```
 
 # 📯 Integreren
+Omdat mijn website met node.js gemaakt is kan GitHub pages niet de website correct inladen. Doormiddel van [Cyclic](https://app.cyclic.sh/#/ ) wordt `npm start` in de serveromgeving uitgevoerd en kan je de website bekijken!
 
 # 📯 Testen
+Toen ik mijn GitHub ging testen werd ik niet doorgestuurd naar mijn GitHub profiel. Ik kreeg de foutmelding; Pop-up window blocked in mijn url bar staan. Dit is dus een setting in safari en het werkt wel in alle andere browsers. 
+
+Verder heb ik veel op responsive getest. Mijn terminal wordt standaard groot beeld wanneer je view kleiner wordt zodat alles makkelijker te zien is.
